@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://keloar.com/">
 <meta property="og:site_name" content="KELOAR">
-<meta property="og:title" content="PS5 + Controller + GTA VI for $499 | KELOAR">
+<meta property="og:title" content="End of year sale: PS5 + Controller + GTA VI for $499 | KELOAR">
 <meta property="og:description" content="End of year offer: the PS5 Slim Digital Edition bundle with Grand Theft Auto VI.">
 <meta property="og:image" content="https://keloar.com/assets/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -53,7 +53,7 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.02em;font-we
 .bar{background:linear-gradient(90deg,#3a0f2e,#2a0f3d 50%,#3d1a1a);border-bottom:1px solid var(--line);text-align:center;font-size:14px;padding:max(9px,env(safe-area-inset-top,0px)) 16px 9px;color:#ffe1ec}
 .bar b{color:#fff}
 </style>
-<div class="bar">End of year offer: PS5 Slim Digital bundle with GTA VI for <b>$499</b></div>
+<div class="bar">End of year sale: PS5 + Controller + GTA VI for <b>$499</b>, ends December 31<span class="cdbar" data-cdbar></span></div>
 
 <style>
 .top{position:sticky;top:0;z-index:30;background:rgba(11,6,18,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
@@ -96,13 +96,20 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.02em;font-we
 }
 @media(max-width:1199px){.hero picture img{height:auto;aspect-ratio:16/10;object-position:80% 50%}}
 @media(max-width:699px){.hero picture img{aspect-ratio:1/1;object-position:50% 50%}.hero .copy{padding-block:32px 8px}}
+.ends{margin:0 0 10px;font-size:14px;color:#ffd2b0;font-weight:600}
+.timer{display:flex;gap:10px;margin:0 0 26px;flex-wrap:wrap}
+.timer span{display:flex;flex-direction:column;align-items:center;min-width:66px;padding:10px 8px;border:1px solid rgba(255,154,77,.35);border-radius:14px;background:rgba(255,79,154,.08);font-size:12px;color:var(--mute)}
+.timer b{font-size:26px;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.over .timer,.over .ends{display:none}
 </style>
 <section class="hero">
 <div class="in copy">
-<p class="kick">End of year offer</p>
+<p class="kick">End of year sale</p>
 <h1><span class="ps">PS5</span><span class="plus">+ Controller + GTA VI</span></h1>
-<p class="sub">The PS5 Slim Digital Edition, a DualSense wireless controller and Grand Theft Auto VI, together in one bundle.</p>
+<p class="sub">The PS5 Slim Digital Edition, a DualSense wireless controller and Grand Theft Auto VI, together in one bundle. The gift everyone wants this holiday season, at a price that only lasts until December 31.</p>
 <div class="price"><span class="amt">$499</span><small>End of year price<br>Console, controller and game</small></div>
+<p class="ends">Sale ends December 31 at 11:59 PM ET</p>
+<div class="timer" data-timer role="timer" aria-label="Time left in the end of year sale"><span><b data-u="d">--</b>days</span><span><b data-u="h">--</b>hours</span><span><b data-u="m">--</b>min</span><span><b data-u="s">--</b>sec</span></div>
 <div class="ctas" id="heroCtas"><a class="btn" href="#order">Order now</a><a class="btn ghost" href="#inside">See what's inside</a></div>
 </div>
 <picture>
@@ -209,14 +216,16 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.02em;font-we
 <section class="band offer" id="order"><div class="in">
 <figure><img src="assets/hero-square.jpg" width="1080" height="1080" alt="The PS5 bundle on a neon-lit podium" loading="lazy"></figure>
 <div>
-<p class="kick">End of year offer</p>
-<h2>Your PS5 bundle</h2>
+<p class="kick">End of year sale</p>
+<h2>Your PS5 bundle, until December 31</h2>
 <ul class="list">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#ig)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>PS5 Slim Digital Edition console</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#ig)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>DualSense wireless controller</li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#ig)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>Grand Theft Auto VI for PS5</li>
 </ul>
 <div class="total"><span class="amt">$499</span><small>for the complete bundle</small></div>
+<p class="ends">The $499 price ends December 31 at 11:59 PM ET</p>
+<div class="timer" data-timer role="timer" aria-label="Time left in the end of year sale"><span><b data-u="d">--</b>days</span><span><b data-u="h">--</b>hours</span><span><b data-u="m">--</b>min</span><span><b data-u="s">--</b>sec</span></div>
 <a class="btn big" href="#order" data-buy>Order now</a>
 <p class="note" id="note" role="status" aria-live="polite"></p>
 <p class="ask">Questions before you order? Write to <a href="mailto:info@keloar.com">info@keloar.com</a></p>
@@ -245,7 +254,7 @@ footer p{margin:0 0 10px}
 .sticky .btn{margin-left:auto;min-height:46px}
 @media(max-width:760px){.sticky{display:flex}}
 </style>
-<div class="sticky" id="sticky" aria-hidden="true"><span><b>$499</b><small>PS5 + Controller + GTA VI</small></span><a class="btn" href="#order" tabindex="-1">Order now</a></div>
+<div class="sticky" id="sticky" aria-hidden="true"><span><b>$499</b><small>End of year sale, ends Dec 31</small></span><a class="btn" href="#order" tabindex="-1">Order now</a></div>
 
 <script>
 {
@@ -281,6 +290,26 @@ footer p{margin:0 0 10px}
     stickyObserver.observe(heroCtas);
     stickyObserver.observe(order);
   }
+  // Compte à rebours : fin de l'offre le 31 décembre 2026 à 23:59:59 heure de New York
+  const END = Date.UTC(2027, 0, 1, 4, 59, 59);
+  const timers = document.querySelectorAll('[data-timer]');
+  const cdbar = document.querySelector('[data-cdbar]');
+  const pad = n => String(n).padStart(2, '0');
+  const tick = () => {
+    const left = END - Date.now();
+    if (left <= 0) {
+      document.body.classList.add('over');
+      cdbar.textContent = '';
+      clearInterval(tickTimer);
+      return;
+    }
+    const s = Math.floor(left / 1000);
+    const v = { d: Math.floor(s / 86400), h: Math.floor(s / 3600) % 24, m: Math.floor(s / 60) % 60, s: s % 60 };
+    for (const t of timers) for (const b of t.querySelectorAll('b')) b.textContent = b.dataset.u === 'd' ? String(v.d) : pad(v[b.dataset.u]);
+    cdbar.textContent = ' · ' + v.d + 'd ' + pad(v.h) + 'h ' + pad(v.m) + 'm left';
+  };
+  const tickTimer = setInterval(tick, 1000);
+  tick();
   document.getElementById('yr').textContent = String(new Date().getFullYear());
 }
 </script>
