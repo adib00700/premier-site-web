@@ -101,6 +101,8 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.02em;font-we
 .timer span{display:flex;flex-direction:column;align-items:center;min-width:66px;padding:10px 8px;border:1px solid rgba(255,154,77,.35);border-radius:14px;background:rgba(255,79,154,.08);font-size:12px;color:var(--mute)}
 .timer b{font-size:26px;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
 .over .timer,.over .ends{display:none}
+.stock{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:600;color:#fff;background:rgba(255,79,154,.15);border:1px solid rgba(255,79,154,.45)}
+.stock::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pink);box-shadow:0 0 10px var(--pink)}
 </style>
 <section class="hero">
 <div class="in copy">
@@ -108,6 +110,7 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.02em;font-we
 <h1><span class="ps">PS5</span><span class="plus">+ Controller + GTA VI</span></h1>
 <p class="sub">The PS5 Slim Digital Edition, a DualSense wireless controller and Grand Theft Auto VI, together in one bundle. The gift everyone wants under the tree this Christmas, at a price that lasts until December 25, while supplies last.</p>
 <div class="price"><span class="amt">$499</span><small>Christmas price<br>Console, controller and game</small></div>
+<p class="stock" data-stock>Only 4 left in stock</p>
 <p class="ends">Sale ends December 25 at 11:59 PM ET, while supplies last</p>
 <div class="timer" data-timer role="timer" aria-label="Time left in the Christmas sale"><span><b data-u="d">--</b>days</span><span><b data-u="h">--</b>hours</span><span><b data-u="m">--</b>min</span><span><b data-u="s">--</b>sec</span></div>
 <div class="ctas" id="heroCtas"><a class="btn" href="#order">Order now</a><a class="btn ghost" href="#inside">See what's inside</a></div>
@@ -224,6 +227,7 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.02em;font-we
 <li><svg viewBox="0 0 24 24" fill="none" stroke="url(#ig)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>Grand Theft Auto VI for PS5</li>
 </ul>
 <div class="total"><span class="amt">$499</span><small>for the complete bundle</small></div>
+<p class="stock" data-stock>Only 4 left in stock</p>
 <p class="ends">The $499 Christmas price ends December 25 at 11:59 PM ET, while supplies last</p>
 <div class="timer" data-timer role="timer" aria-label="Time left in the Christmas sale"><span><b data-u="d">--</b>days</span><span><b data-u="h">--</b>hours</span><span><b data-u="m">--</b>min</span><span><b data-u="s">--</b>sec</span></div>
 <a class="btn big" href="#order" data-buy>Order now</a>
@@ -254,18 +258,24 @@ footer p{margin:0 0 10px}
 .sticky .btn{margin-left:auto;min-height:46px}
 @media(max-width:760px){.sticky{display:flex}}
 </style>
-<div class="sticky" id="sticky" aria-hidden="true"><span><b>$499</b><small>Christmas sale, ends Dec 25</small></span><a class="btn" href="#order" tabindex="-1">Order now</a></div>
+<div class="sticky" id="sticky" aria-hidden="true"><span><b>$499</b><small data-stock-short>Only 4 left, ends Dec 25</small></span><a class="btn" href="#order" tabindex="-1">Order now</a></div>
 
 <script>
 {
   // Lien de paiement à coller ici quand le paiement sera prêt (page produit ou checkout).
   const CHECKOUT_URL = '';
+  // Stock restant : à mettre à jour après chaque vente (0 = épuisé).
+  const STOCK = 4;
+  const stockText = STOCK > 0 ? 'Only ' + STOCK + ' left in stock' : 'Sold out';
+  for (const el of document.querySelectorAll('[data-stock]')) el.textContent = stockText;
+  for (const el of document.querySelectorAll('[data-stock-short]')) el.textContent = STOCK > 0 ? 'Only ' + STOCK + ' left, ends Dec 25' : 'Sold out';
   const note = document.getElementById('note');
   for (const b of document.querySelectorAll('[data-buy]')) {
     if (CHECKOUT_URL) { b.href = CHECKOUT_URL; continue; }
+    if (STOCK <= 0) b.textContent = 'Sold out';
     b.addEventListener('click', e => {
       e.preventDefault();
-      note.textContent = 'Online checkout opens very soon. Write to info@keloar.com to be notified.';
+      note.textContent = STOCK <= 0 ? 'This bundle is sold out. Write to info@keloar.com to hear about the next restock.' : 'Online checkout opens very soon. Write to info@keloar.com to be notified.';
     });
   }
   const sticky = document.getElementById('sticky');
