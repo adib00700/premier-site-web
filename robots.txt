@@ -1,9 +1,6 @@
 User-agent: *
 Allow: /
-# Anciens exercices, sans rapport avec Keloar
+# Anciens exercices
 Disallow: /exercice/
-# Anciennes adresses, redirigées vers l'accueil
-Disallow: /a-propos.html
-Disallow: /contact.html
 
 Sitemap: https://keloar.com/sitemap.xml
