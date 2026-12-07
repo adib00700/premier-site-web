@@ -109,6 +109,14 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.02em;font-we
 .over .timer,.over .ends{display:none}
 .stock{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:600;color:#fff;background:rgba(255,79,154,.15);border:1px solid rgba(255,79,154,.45)}
 .stock::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pink);box-shadow:0 0 10px var(--pink)}
+/* Fond flou : la scène du podium sert d'arrière-plan au texte, à toutes les tailles */
+.hero{display:grid;align-items:center;min-height:min(88svh,880px)}
+.hero picture{position:absolute;inset:0}
+.hero picture img{height:100%;aspect-ratio:auto;object-position:62% 50%;transform:scale(1.1);filter:blur(12px) brightness(.72) saturate(1.15);animation:settleb 1.8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes settleb{from{transform:scale(1.18);opacity:.3}to{transform:scale(1.1);opacity:1}}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(9,5,15,.72),rgba(9,5,15,.35) 65%,rgba(9,5,15,.25))}
+.hero .copy{padding-block:56px}
+@media(max-width:699px){.hero picture img{aspect-ratio:auto;object-position:50% 50%}.hero::after{background:linear-gradient(180deg,rgba(9,5,15,.5),rgba(9,5,15,.78))}.hero .copy{padding-block:40px 52px}}
 </style>
 <section class="hero">
 <div class="in copy">
