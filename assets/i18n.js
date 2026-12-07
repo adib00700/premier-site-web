@@ -109,6 +109,8 @@
     'PS5 Slim Digital Edition console': ['Console PS5 Slim Digital Edition', 'Consola PS5 Slim Digital Edition', 'جهاز PS5 Slim Digital Edition', 'PS5 Slim 数字版主机'],
     'Grand Theft Auto VI for PS5': ['Grand Theft Auto VI pour PS5', 'Grand Theft Auto VI para PS5', 'Grand Theft Auto VI لجهاز PS5', 'Grand Theft Auto VI（PS5 版）'],
     'for the complete bundle': ['pour le pack complet', 'por el pack completo', 'للباقة الكاملة', '整套价格'],
+    'Add a Cosmic Red DualSense controller': ['Ajouter une manette DualSense Cosmic Red', 'Añadir un mando DualSense Cosmic Red', 'أضف يد تحكم DualSense بلون Cosmic Red', '加购 Cosmic Red 配色 DualSense 手柄'],
+    'Christmas price, while supplies last': ['Prix de Noël, dans la limite des stocks', 'Precio de Navidad, hasta agotar existencias', 'سعر الكريسماس، حتى نفاد الكمية', '圣诞价，售完即止'],
     'The $499 Christmas price ends December 25 at 11:59 PM ET, while supplies last': [
       'Le prix de Noël à 499 $ prend fin le 25 décembre à 23 h 59 (heure de New York), dans la limite des stocks',
       'El precio de Navidad de $499 termina el 25 de diciembre a las 23:59 (hora del Este), hasta agotar existencias',
