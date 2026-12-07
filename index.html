@@ -117,9 +117,15 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.02em;font-we
 .hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(9,5,15,.72),rgba(9,5,15,.35) 65%,rgba(9,5,15,.25))}
 .hero .copy{padding-block:56px}
 @media(max-width:699px){.hero picture img{aspect-ratio:auto;object-position:50% 50%}.hero::after{background:linear-gradient(180deg,rgba(9,5,15,.5),rgba(9,5,15,.78))}.hero .copy{padding-block:40px 52px}}
+/* Photo nette de la promo par-dessus un fond légèrement flou */
+.hero picture img{filter:blur(5px) brightness(.7) saturate(1.1)}
+.hero .copy{display:grid;gap:24px;align-items:center}
+.shot{width:100%;max-width:560px;justify-self:center;-webkit-mask-image:radial-gradient(closest-side,#000 80%,transparent);mask-image:radial-gradient(closest-side,#000 80%,transparent)}
+@media(min-width:1000px){.hero .copy{grid-template-columns:minmax(0,1fr) minmax(0,560px)}}
 </style>
 <section class="hero">
 <div class="in copy">
+<div class="txt0">
 <p class="kick">Christmas sale</p>
 <h1><span class="ps">PS5</span><span class="plus">+ Controller + GTA VI</span></h1>
 <p class="sub">The PS5 Slim Digital Edition, a DualSense wireless controller and Grand Theft Auto VI, together in one bundle. The gift everyone wants under the tree this Christmas, at a price that lasts until December 25, while supplies last.</p>
@@ -128,6 +134,8 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.02em;font-we
 <p class="ends">Sale ends December 25 at 11:59 PM ET, while supplies last</p>
 <div class="timer" data-timer role="timer" aria-label="Time left in the Christmas sale"><span><b data-u="d">--</b>days</span><span><b data-u="h">--</b>hours</span><span><b data-u="m">--</b>min</span><span><b data-u="s">--</b>sec</span></div>
 <div class="ctas" id="heroCtas"><a class="btn" href="#order">Order now</a><a class="btn ghost" href="#inside">See what's inside</a></div>
+</div>
+<img class="shot" src="assets/hero-square.jpg" width="1080" height="1080" alt="PS5 Slim Digital Edition, DualSense controller and Grand Theft Auto VI on a neon-lit podium">
 </div>
 <picture>
 <source media="(min-width:700px)" srcset="assets/hero-2400.jpg 2400w, assets/hero-1280.jpg 1280w" sizes="100vw">
