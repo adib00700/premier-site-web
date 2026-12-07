@@ -53,21 +53,27 @@ h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.02em;font-we
 .bar{background:linear-gradient(90deg,#3a0f2e,#2a0f3d 50%,#3d1a1a);border-bottom:1px solid var(--line);text-align:center;font-size:14px;padding:max(9px,env(safe-area-inset-top,0px)) 16px 9px;color:#ffe1ec}
 .bar b{color:#fff}
 </style>
-<div class="bar">Christmas sale: PS5 + Controller + GTA VI for <b>$499</b>, until December 25 while supplies last<span class="cdbar" data-cdbar></span></div>
 
 <style>
-.top{position:sticky;top:0;z-index:30;background:rgba(11,6,18,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:30;padding-top:env(safe-area-inset-top,0px);background:rgba(11,6,18,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .top .in{display:flex;align-items:center;gap:24px;height:68px}
 .logo{font-weight:800;font-size:20px;letter-spacing:.34em;text-decoration:none;background:linear-gradient(90deg,#fff,#d9cbff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .top nav{display:flex;gap:26px;margin-left:auto}
 .top nav a{text-decoration:none;color:var(--mute);font-size:15px;padding:10px 0}
 .top nav a:hover{color:var(--ink)}
 .top .btn{min-height:42px;padding:9px 20px}
+.tick{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{display:flex;width:max-content;animation:tick 32s linear infinite}
+.tick:hover .track{animation-play-state:paused}
+.track p{margin:0;padding-right:28px;white-space:nowrap;font-size:15px;color:#ffe1ec;font-variant-numeric:tabular-nums}
+.track b{color:#fff}
+.track i{font-style:normal;color:var(--orange);padding:0 14px}
+@keyframes tick{to{transform:translateX(-50%)}}
 @media(max-width:820px){.top nav{gap:16px}.top nav a{font-size:14px}}
 @media(max-width:700px){.top nav{display:none}.top .btn{margin-left:auto}}
 </style>
 <header class="top"><div class="in">
-<a class="logo" href="#">KELOAR</a>
+<div class="tick" aria-label="Christmas sale: PS5 + Controller + GTA VI for $499, ends December 25, while supplies last"><div class="track"><p><b>Christmas sale</b><i>✦</i>PS5 + Controller + GTA VI for <b>$499</b><i>✦</i>Ends December 25<span data-cdbar></span><i>✦</i><span data-stock-tick>Only 4 left in stock</span><i>✦</i>While supplies last</p><p aria-hidden="true"><b>Christmas sale</b><i>✦</i>PS5 + Controller + GTA VI for <b>$499</b><i>✦</i>Ends December 25<span data-cdbar></span><i>✦</i><span data-stock-tick>Only 4 left in stock</span><i>✦</i>While supplies last</p></div></div>
 <nav aria-label="Sections"><a href="#inside">The bundle</a><a href="#features">Features</a><a href="#gta">GTA VI</a><a href="#faq">FAQ</a></nav>
 <a class="btn" href="#order">Order now</a>
 </div></header>
@@ -295,6 +301,7 @@ footer .logo{font-size:18px}
   const STOCK = 4;
   const stockText = STOCK > 0 ? 'Only ' + STOCK + ' left in stock' : 'Sold out';
   for (const el of document.querySelectorAll('[data-stock]')) el.textContent = stockText;
+  for (const el of document.querySelectorAll('[data-stock-tick]')) el.textContent = stockText;
   for (const el of document.querySelectorAll('[data-stock-short]')) el.textContent = STOCK > 0 ? 'Only ' + STOCK + ' left, ends Dec 25' : 'Sold out';
   const note = document.getElementById('note');
   for (const b of document.querySelectorAll('[data-buy]')) {
@@ -330,20 +337,21 @@ footer .logo{font-size:18px}
   // Compte à rebours : fin de l'offre de Noël le 25 décembre 2026 à 23:59:59 heure de New York
   const END = Date.UTC(2026, 11, 26, 4, 59, 59);
   const timers = document.querySelectorAll('[data-timer]');
-  const cdbar = document.querySelector('[data-cdbar]');
+  const cdbars = document.querySelectorAll('[data-cdbar]');
   const pad = n => String(n).padStart(2, '0');
   const tick = () => {
     const left = END - Date.now();
     if (left <= 0) {
       document.body.classList.add('over');
-      cdbar.textContent = '';
+      for (const c of cdbars) c.textContent = '';
       clearInterval(tickTimer);
       return;
     }
     const s = Math.floor(left / 1000);
     const v = { d: Math.floor(s / 86400), h: Math.floor(s / 3600) % 24, m: Math.floor(s / 60) % 60, s: s % 60 };
     for (const t of timers) for (const b of t.querySelectorAll('b')) b.textContent = b.dataset.u === 'd' ? String(v.d) : pad(v[b.dataset.u]);
-    cdbar.textContent = ' · ' + v.d + 'd ' + pad(v.h) + 'h ' + pad(v.m) + 'm left';
+    const cdText = ' · ' + v.d + 'd ' + pad(v.h) + 'h ' + pad(v.m) + 'm left';
+    for (const c of cdbars) if (c.textContent !== cdText) c.textContent = cdText;
   };
   const tickTimer = setInterval(tick, 1000);
   tick();
