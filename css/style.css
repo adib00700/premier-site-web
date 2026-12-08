@@ -202,10 +202,10 @@ em { font-style: italic; color: var(--brass); }
 .hero-lead { font-size: 1.2rem; color: var(--muted); max-width: 460px; margin-bottom: 36px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; }
 .hero-visual { position: relative; padding: 0 0 40px 24px; }
-.hero-frame { position: relative; aspect-ratio: 4 / 5; border-radius: 200px 200px var(--radius) var(--radius); }
+.hero-frame { position: relative; aspect-ratio: 1 / 1; border-radius: 160px 160px var(--radius) var(--radius); }
 .hero-frame::after { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(255, 255, 255, .55); border-radius: 190px 190px 2px 2px; pointer-events: none; }
 .hero-tag {
-  position: absolute; left: 0; bottom: 70px; z-index: 3; background: var(--cream); padding: 16px 22px; border-radius: var(--radius);
+  position: absolute; left: -28px; top: 0; z-index: 3; background: var(--cream); padding: 16px 22px; border-radius: var(--radius);
   box-shadow: 0 24px 50px rgba(30, 28, 24, .18); display: grid; gap: 2px; text-decoration: none;
 }
 .hero-tag small { font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--brass-text); }
