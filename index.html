@@ -21,11 +21,11 @@
 <style>
 @font-face{font-family:"Geist";font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/geist-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Geist";font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/geist-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-:root{color-scheme:dark;--ink:#0b0c10;--ink2:#13151c;--ink3:#1b1e27;--line:rgba(255,255,255,.09);--paper:#f3f3ef;--txt:#f3f3ef;--mute:#9b9eac;--dim:#5d6070;--co:#2f54ff;--co2:#5a78ff;--cr:#ff5b3a;--r:28px;--e:cubic-bezier(.2,.7,.1,1)}
+:root{color-scheme:dark;--ink:#0b0c10;--ink2:#13151c;--ink3:#1b1e27;--line:rgba(255,255,255,.09);--paper:#f3f3ef;--txt:#f3f3ef;--mute:#9b9eac;--dim:#5d6070;--co:#c9a24a;--co2:#e0bd6a;--cr:#8a3424;--r:28px;--e:cubic-bezier(.2,.7,.1,1)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--ink);color:var(--txt);font:16.5px/1.65 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:Geist,system-ui,sans-serif;font-weight:600;line-height:1.12;margin:0;letter-spacing:-.018em;text-wrap:balance}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:600;line-height:1.02;margin:0;letter-spacing:-.005em;text-wrap:balance}
 h2{font-size:clamp(34px,4.4vw,56px);line-height:1.1}
 h3{line-height:1.2;letter-spacing:-.01em}
 a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}
@@ -33,12 +33,12 @@ a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:aut
 .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 28px;border-radius:999px;font:600 16px Geist,system-ui,sans-serif;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--txt);cursor:pointer;overflow:hidden;transition:transform .35s var(--e),background .35s,border-color .35s,color .35s;isolation:isolate}
 .btn::before{content:"";position:absolute;inset:0;background:var(--txt);border-radius:inherit;transform:translateY(101%);transition:transform .45s var(--e);z-index:-1}
 .btn:hover::before{transform:none}.btn:hover{color:var(--ink);border-color:var(--txt)}
-.btn.p{background:var(--co);border-color:var(--co);color:#fff}.btn.p::before{background:#fff}
+.btn.p{background:var(--co);border-color:var(--co);color:#0b0c10}.btn.p::before{background:#f3f3ef}
 .btn .ar{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;transition:transform .4s var(--e)}
 .btn:hover .ar{transform:rotate(-45deg);background:var(--cr);color:#fff}
 .tag{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--mute);background:rgba(255,255,255,.03)}
-.tag i{width:8px;height:8px;border-radius:50%;background:var(--cr);box-shadow:0 0 0 0 rgba(255,91,58,.6);animation:pu 2s infinite}
-@keyframes pu{70%{box-shadow:0 0 0 10px rgba(255,91,58,0)}100%{box-shadow:0 0 0 0 rgba(255,91,58,0)}}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--cr);box-shadow:0 0 0 0 rgba(138,52,36,.6);animation:pu 2s infinite}
+@keyframes pu{70%{box-shadow:0 0 0 10px rgba(138,52,36,0)}100%{box-shadow:0 0 0 0 rgba(138,52,36,0)}}
 :focus-visible{outline:2px solid var(--cr);outline-offset:4px;border-radius:6px}
 ::selection{background:var(--co);color:#fff}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -76,7 +76,7 @@ header.hide{transform:translateY(-120%)}
 </style>
 <div id="bar"></div>
 <header id="hd"><div class="nv">
-<a class="logo" href="#top" aria-label="Keloar Studio, accueil"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#2f54ff"/><path d="M9 7v14M9 14l8-7M12 11.5L19 21" stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="21" cy="8" r="2.4" fill="#ff5b3a"/></svg>Keloar Studio</a>
+<a class="logo" href="#top" aria-label="Keloar Studio, accueil"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#c9a24a"/><path d="M9 7v14M9 14l8-7M12 11.5L19 21" stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="21" cy="8" r="2.4" fill="#8a3424"/></svg>Keloar Studio</a>
 <nav class="links" aria-label="Navigation principale"><a href="#services">Services</a><a href="#methode">Méthode</a><a href="#concepts">Concepts</a><a href="#formules">Formules</a><a href="#faq">Questions</a></nav>
 <a class="btn p mag" href="#contact">Devis gratuit <span class="ar">→</span></a>
 <button id="mb" aria-label="Ouvrir le menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path id="mbp" d="M2 7h16M2 13h16"/></svg></button>
@@ -87,19 +87,19 @@ header.hide{transform:translateY(-120%)}
 #top{position:relative;min-height:100svh;display:flex;align-items:center;padding:130px 0 70px;overflow:hidden}
 #top::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse 70% 60% at 60% 45%,#000 10%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 60% 45%,#000 10%,transparent 75%);opacity:.55}
 .glow{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none}
-.g1{width:620px;height:620px;background:rgba(47,84,255,.42);right:-120px;top:8%}
-.g2{width:360px;height:360px;background:rgba(255,91,58,.22);right:30%;bottom:-80px}
+.g1{width:620px;height:620px;background:rgba(201,162,74,.22);right:-120px;top:8%}
+.g2{width:360px;height:360px;background:rgba(138,52,36,.3);right:30%;bottom:-80px}
 .hero{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;width:100%}
-.hero h1{font-size:clamp(40px,5.6vw,80px);line-height:1.07;margin:28px 0 0;font-weight:600;letter-spacing:-.025em}
+.hero h1{font-size:clamp(42px,5.2vw,80px);line-height:.98;margin:28px 0 0;font-weight:600;letter-spacing:-.01em}
 .hero h1 .wd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
 .hero h1 .wd>span{display:inline-block}
-.hero h1 em{font-style:normal;color:#8fa2ff}
+.hero h1 em{font-style:italic;color:var(--co)}
 .lead{font-size:clamp(17px,1.5vw,20px);color:var(--mute);max-width:500px;margin:28px 0 36px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .proof{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:40px;padding:0;list-style:none;font-size:15px;color:var(--mute)}
 .proof li{display:flex;align-items:center;gap:9px}
 .proof svg{flex:none}
-.vis{position:relative;aspect-ratio:1600/1344}
+.vis{position:relative;aspect-ratio:16/9}
 .vis img{width:100%;filter:drop-shadow(0 40px 60px rgba(0,0,0,.55))}
 .chip{position:absolute;display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:18px;background:rgba(27,30,39,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);font-size:14px;font-weight:600;white-space:nowrap;box-shadow:0 20px 40px rgba(0,0,0,.35);animation:fl 6s ease-in-out infinite}
 .chip b{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;font-size:15px}
@@ -121,10 +121,10 @@ header.hide{transform:translateY(-120%)}
 <h1 id="h1">Création de sites web et marketing digital qui font <em>grandir</em> votre business.</h1>
 <p class="lead hx">Sites vitrines, boutiques en ligne et campagnes digitales. Un studio, un interlocuteur, et des résultats que vous pouvez suivre.</p>
 <div class="cta hx"><a class="btn p mag" href="#contact">Démarrer mon projet <span class="ar">→</span></a><a class="btn mag" href="#services">Voir nos services</a></div>
-<ul class="proof hx"><li><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2f54ff"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#fff" stroke-width="2" fill="none"/></svg>Devis gratuit sous 24 h</li><li><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2f54ff"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#fff" stroke-width="2" fill="none"/></svg>Prix fixe annoncé</li><li><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#2f54ff"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#fff" stroke-width="2" fill="none"/></svg>Vous restez propriétaire</li></ul>
+<ul class="proof hx"><li><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#c9a24a"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#fff" stroke-width="2" fill="none"/></svg>Devis gratuit sous 24 h</li><li><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#c9a24a"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#fff" stroke-width="2" fill="none"/></svg>Prix fixe annoncé</li><li><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#c9a24a"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#fff" stroke-width="2" fill="none"/></svg>Vous restez propriétaire</li></ul>
 </div>
 <div class="vis" id="vis">
-<img id="himg" src="img/hero.webp" width="1600" height="1344" alt="Illustration 3D : un site web, un smartphone et un graphique de croissance">
+<video id="himg" src="hero3d.mp4" poster="img/hero.webp" autoplay muted loop playsinline aria-label="Animation 3D : anneau d'or et volumes en rotation" style="width:100%;border-radius:28px;aspect-ratio:16/9;object-fit:cover"></video>
 <div class="chip c1"><b>✦</b>Design sur mesure</div>
 <div class="chip c2"><b>↗</b>Pensé pour convertir</div>
 <div class="chip c3"><b>G</b>Optimisé pour Google</div>
@@ -143,6 +143,81 @@ header.hide{transform:translateY(-120%)}
 @keyframes mq{to{transform:translateX(-50%)}}
 </style>
 <div class="mq" aria-hidden="true"><div class="row" id="r1"></div><div class="row r2" id="r2"></div></div>
+
+<style>
+#vitrine{position:relative;height:600vh;background:var(--ink)}
+#vitrine .pin{position:sticky;top:0;height:100vh;height:100svh;display:grid;grid-template-rows:auto minmax(0,1fr);gap:clamp(14px,2.5vh,28px);padding-top:clamp(84px,11vh,120px);padding-bottom:clamp(18px,4vh,40px)}
+#vitrine .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(20px,5vw,80px);align-items:end}
+#vitrine h2{margin:14px 0 0}
+#vitrine .say{position:relative;min-height:7.2em}
+#vitrine .say div{position:absolute;inset:auto 0 0 0;opacity:0;transform:translateY(14px);transition:opacity .6s var(--e),transform .6s var(--e)}
+#vitrine .say div.on{opacity:1;transform:none}
+#vitrine .say b{display:block;font:600 13px/1 Geist,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--co);margin-bottom:10px}
+#vitrine .say p{margin:0;color:var(--mute);font-size:17px;max-width:440px}
+#vitrine .stage{position:relative;border-radius:var(--r);overflow:hidden;background:#0d0d0e;border:1px solid var(--line);min-height:0;justify-self:center;align-self:start;height:100%;aspect-ratio:16/10;max-width:100%}
+#vitrine canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#vitrine .ecr{position:absolute;left:0;top:0;width:1152px;height:720px;overflow:hidden;transform-origin:0 0;opacity:0;background:#0b0c10;pointer-events:none;backface-visibility:hidden}
+#vitrine .ecr img{display:block;width:1152px;height:auto;max-width:none;will-change:transform}
+#vitrine .ecr::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,rgba(255,255,255,.07),rgba(255,255,255,0) 38%)}
+#vitrine .bar{position:absolute;left:24px;right:24px;bottom:18px;height:2px;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden}
+#vitrine .bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--co),var(--co2));transform-origin:left;transform:scaleX(0)}
+#vitrine .load{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);font-size:14px;transition:opacity .5s}
+@media(max-width:860px){#vitrine{height:480vh}#vitrine .top{grid-template-columns:1fr;gap:6px}#vitrine .say{min-height:6.4em}#vitrine .say p{font-size:15.5px}#vitrine .stage{height:auto;width:100%;align-self:center;border-radius:20px}}
+</style>
+<section id="vitrine" aria-label="Le savoir-faire">
+<div class="pin w">
+<div class="top">
+<div><span class="tag"><i></i>Le savoir-faire</span><h2>Votre futur site, <em>prêt à s'ouvrir</em>.</h2></div>
+<div class="say" id="say">
+<div class="on"><b>01 · Le projet</b><p>On part de votre métier, de vos clients et de vos objectifs. Jamais d'un modèle tout fait.</p></div>
+<div><b>02 · Le design</b><p>Design, textes, photos : chaque détail est travaillé à la main, jusqu'au dernier pixel.</p></div>
+<div><b>03 · Votre site en ligne</b><p>Votre site est en ligne, rapide, et donne envie dès la première seconde. Vos clients n'ont plus qu'à entrer.</p></div>
+</div>
+</div>
+<div class="stage" id="stage">
+<canvas id="seq" role="img" aria-label="Un ordinateur portable s'ouvre et affiche le site de Keloar Studio"></canvas>
+<div class="ecr" id="scr" aria-hidden="true"><img id="scrimg" src="img/ecran.webp" alt="" width="1152" height="5760" decoding="async"></div>
+<div class="load" id="sload">Chargement…</div>
+<div class="bar"><i id="sbar"></i></div>
+</div>
+</div>
+</section>
+<script>
+(()=>{
+const N=73,Q=[[-0.457,293.75,527.94,833.66,675.11,968.68,506.29,489.07,400.38],[-0.455,293.65,527.28,833.81,674.27,968.68,506.23,488.99,400.39],[-0.45,293.37,525.31,834.26,671.81,968.69,506.05,488.74,400.43],[-0.44,292.94,522.08,835.02,667.75,968.72,505.76,488.34,400.49],[-0.427,292.38,517.62,836.1,662.12,968.75,505.36,487.79,400.57],[-0.411,291.76,511.93,837.51,654.95,968.79,504.86,487.1,400.68],[-0.391,291.11,505.03,839.29,646.25,968.84,504.25,486.27,400.81],[-0.367,290.5,496.93,841.44,636.02,968.9,503.54,485.31,400.96],[-0.34,289.99,487.64,844.0,624.28,968.97,502.74,484.24,401.12],[-0.309,289.64,477.18,846.99,611.05,969.05,501.84,483.05,401.31],[-0.276,289.53,465.57,850.43,596.34,969.14,500.85,481.77,401.52],[-0.238,289.71,452.84,854.34,580.21,969.23,499.77,480.39,401.74],[-0.198,290.25,439.03,858.72,562.69,969.34,498.61,478.92,401.99],[-0.155,291.2,424.21,863.57,543.88,969.44,497.37,477.38,402.25],[-0.108,292.61,408.45,868.88,523.86,969.55,496.07,475.76,402.54],[-0.059,294.53,391.84,874.63,502.75,969.66,494.71,474.08,402.86],[-0.008,296.98,374.5,880.78,480.7,969.76,493.29,472.34,403.2],[0.045,299.97,356.56,887.3,457.87,969.85,491.84,470.55,403.58],[0.1,303.52,338.15,894.11,434.44,969.93,490.35,468.71,404.01],[0.156,307.61,319.45,901.16,410.63,969.99,488.85,466.82,404.47],[0.213,312.22,300.61,908.37,386.63,970.02,487.34,464.89,405.0],[0.271,317.31,281.83,915.65,362.7,970.02,485.84,462.92,405.58],[0.328,322.83,263.27,922.92,339.04,969.98,484.36,460.91,406.23],[0.385,328.72,245.13,930.08,315.88,969.9,482.92,458.87,406.96],[0.44,334.9,227.59,937.04,293.46,969.76,481.52,456.79,407.77],[0.495,341.29,210.79,943.71,271.96,969.57,480.19,454.67,408.66],[0.547,347.82,194.9,950.01,251.57,969.32,478.92,452.52,409.66],[0.597,354.38,180.05,955.88,232.44,969.0,477.74,450.33,410.75],[0.645,360.89,166.35,961.24,214.71,968.6,476.66,448.1,411.96],[0.689,367.27,153.88,966.04,198.47,968.13,475.68,445.83,413.27],[0.731,373.44,142.71,970.25,183.79,967.58,474.81,443.53,414.7],[0.769,379.32,132.87,973.83,170.7,966.95,474.06,441.18,416.24],[0.804,384.84,124.37,976.78,159.21,966.24,473.44,438.79,417.89],[0.835,389.94,117.2,979.09,149.29,965.44,472.94,436.37,419.67],[0.863,394.59,111.32,980.77,140.91,964.56,472.56,433.9,421.55],[0.888,398.74,106.68,981.85,133.97,963.6,472.31,431.4,423.54],[0.909,402.36,103.21,982.34,128.4,962.56,472.19,428.85,425.63],[0.927,405.44,100.81,982.3,124.09,961.45,472.19,426.28,427.81],[0.943,407.97,99.39,981.74,120.92,960.26,472.31,423.66,430.08],[0.955,409.94,98.85,980.74,118.77,959.01,472.53,421.02,432.44],[0.966,411.36,99.06,979.33,117.51,957.69,472.85,418.35,434.85],[0.974,412.25,99.91,977.56,117.0,956.32,473.27,415.66,437.33],[0.98,412.61,101.29,975.49,117.12,954.91,473.78,412.95,439.85],[0.985,412.48,103.07,973.18,117.73,953.45,474.35,410.23,442.41],[0.988,411.86,105.15,970.67,118.71,951.96,474.99,407.5,444.99],[0.991,410.8,107.42,968.02,119.94,950.44,475.69,404.77,447.58],[0.993,409.3,109.77,965.28,121.32,948.91,476.43,402.04,450.16],[0.994,407.41,112.12,962.5,122.75,947.37,477.21,399.31,452.74],[0.994,405.13,114.39,959.72,124.14,945.82,478.02,396.61,455.29],[0.995,402.51,116.5,957.01,125.42,944.29,478.84,393.92,457.82],[0.995,399.56,118.4,954.4,126.53,942.77,479.68,391.26,460.3],[0.996,396.36,120.09,951.92,127.47,941.27,480.53,388.64,462.73],[0.996,393.23,121.72,949.49,128.39,939.79,481.36,386.09,465.1],[0.997,390.19,123.29,947.13,129.29,938.34,482.19,383.62,467.41],[0.997,387.26,124.81,944.82,130.18,936.92,483.0,381.24,469.63],[0.997,384.44,126.28,942.59,131.05,935.54,483.79,378.94,471.78],[0.998,381.73,127.68,940.43,131.89,934.19,484.56,376.74,473.84],[0.998,379.14,129.02,938.36,132.71,932.89,485.3,374.64,475.82],[0.998,376.67,130.3,936.37,133.5,931.64,486.02,372.64,477.7],[0.998,374.34,131.5,934.48,134.26,930.44,486.71,370.74,479.48],[0.998,372.15,132.63,932.69,134.98,929.3,487.36,368.96,481.16],[0.998,370.1,133.69,931.01,135.66,928.23,487.98,367.3,482.73],[0.998,368.19,134.67,929.44,136.3,927.22,488.56,365.75,484.18],[0.998,366.44,135.57,927.99,136.89,926.29,489.09,364.34,485.52],[0.998,364.85,136.39,926.67,137.43,925.45,489.59,363.05,486.74],[0.998,363.43,137.12,925.49,137.92,924.68,490.03,361.89,487.83],[0.998,362.18,137.76,924.44,138.35,924.0,490.42,360.88,488.8],[0.998,361.1,138.32,923.54,138.73,923.42,490.76,360.01,489.62],[0.998,360.21,138.77,922.79,139.04,922.93,491.04,359.28,490.31],[0.998,359.51,139.14,922.2,139.28,922.54,491.27,358.71,490.85],[0.998,359.0,139.4,921.77,139.46,922.26,491.43,358.3,491.24],[0.998,358.69,139.56,921.51,139.57,922.09,491.53,358.05,491.48],[0.998,358.58,139.61,921.42,139.61,922.04,491.56,357.96,491.56]],IW=1280,IH=800,SW=1152,SH=720,PH=5760,OPEN=.46,SCR0=.5;
+const cv=document.getElementById('seq'),cx=cv.getContext('2d'),sec=document.getElementById('vitrine'),
+stage=document.getElementById('stage'),bar=document.getElementById('sbar'),says=[...document.querySelectorAll('#say div')],
+ld=document.getElementById('sload'),sc=document.getElementById('scr'),pg=document.getElementById('scrimg'),imgs=[],
+rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let cur=0,tgt=0,drawn=-1,lastKey='',loaded=0,cw=0,ch=0;
+const src=i=>'img/seq/f_'+String(i+1).padStart(2,'0')+'.webp';
+function size(){const r=stage.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);cw=r.width;ch=r.height;cv.width=Math.round(cw*d);cv.height=Math.round(ch*d);drawn=-1;lastKey=''}
+function near(i){for(let k=0;k<N;k++){const a=i-k,b=i+k;if(a>=0&&imgs[a]&&imgs[a].complete&&imgs[a].naturalWidth)return[imgs[a],a];if(b<N&&imgs[b]&&imgs[b].complete&&imgs[b].naturalWidth)return[imgs[b],b];}return null}
+function fit(){const s=Math.max(cw/IW,ch/IH);return[s,(cw-IW*s)/2,(ch-IH*s)*.62]}
+function draw(i){const r=near(i);if(!r)return -1;const[im,k]=r,[s,ox,oy]=fit(),d=cv.width/cw;
+cx.drawImage(im,ox*d,oy*d,IW*s*d,IH*s*d);drawn=i;return k}
+// homographie : rectangle de l'écran -> quadrilatère de l'image
+function homog(q){const S=[[0,0],[SW,0],[SW,SH],[0,SH]],A=[],B=[];
+for(let i=0;i<4;i++){const[x,y]=S[i],[u,v]=q[i];A.push([x,y,1,0,0,0,-u*x,-u*y]);B.push(u);A.push([0,0,0,x,y,1,-v*x,-v*y]);B.push(v)}
+for(let c=0;c<8;c++){let m=c;for(let r=c+1;r<8;r++)if(Math.abs(A[r][c])>Math.abs(A[m][c]))m=r;[A[c],A[m]]=[A[m],A[c]];[B[c],B[m]]=[B[m],B[c]];
+for(let r=0;r<8;r++)if(r!==c){const f=A[r][c]/A[c][c];for(let k=c;k<8;k++)A[r][k]-=f*A[c][k];B[r]-=f*B[c]}}
+const h=B.map((b,i)=>b/A[i][i]);return'matrix3d('+[h[0],h[3],0,h[6],h[1],h[4],0,h[7],0,0,1,0,h[2],h[5],0,1].join(',')+')'}
+function screen(k,inner){const q=Q[k];if(!q||q[0]<.12){sc.style.opacity=0;return}
+const[s,ox,oy]=fit(),pts=[[q[1],q[2]],[q[3],q[4]],[q[5],q[6]],[q[7],q[8]]].map(([x,y])=>[ox+x*s,oy+y*s]);
+const key=k+'|'+cw+'|'+ch;if(key!==lastKey){sc.style.transform=homog(pts);lastKey=key}
+sc.style.opacity=Math.min(1,(q[0]-.12)/.25);pg.style.transform='translateY('+(-inner*(PH-SH)).toFixed(1)+'px)'}
+function prog(){const r=sec.getBoundingClientRect(),t=sec.offsetHeight-innerHeight;return Math.min(1,Math.max(0,-r.top/t))}
+function render(p){const fi=Math.round(Math.min(1,p/OPEN)*(N-1)),inner=Math.min(1,Math.max(0,(p-SCR0)/(1-SCR0)));
+let k=drawn;if(fi!==drawn){k=draw(fi);if(k<0)return}screen(fi,inner);bar.style.transform='scaleX('+p+')';
+const st=p<.25?0:p<SCR0?1:2;says.forEach((d,j)=>d.classList.toggle('on',j===st))}
+function tick(){tgt=prog();cur+=(tgt-cur)*.16;if(Math.abs(tgt-cur)<.0004)cur=tgt;render(cur);requestAnimationFrame(tick)}
+const order=[0,N-1];for(let i=1;i<N-1;i++)order.push(i);
+order.forEach(i=>{const im=new Image();im.decoding='async';im.onload=()=>{loaded++;if(loaded===1||i===0){ld.style.opacity=0;drawn=-1}};im.src=src(i);imgs[i]=im});
+size();addEventListener('resize',size);
+if(rm){const f=()=>{if(imgs[N-1].complete){drawn=-1;render(SCR0);ld.style.opacity=0}else setTimeout(f,100)};f();return}
+requestAnimationFrame(tick);
+})();
+</script>
 
 <style>
 .light{background:var(--paper);color:var(--ink);border-radius:44px 44px 0 0;position:relative;z-index:2}
@@ -207,7 +282,7 @@ section.s{padding:clamp(80px,11vw,150px) 0}
 .steps .pr{background:linear-gradient(var(--co),var(--cr));transform-origin:top;transform:scaleY(0)}
 .st{position:relative;background:var(--ink2);border:1px solid var(--line);border-radius:var(--r);padding:30px}
 .st::before{content:"";position:absolute;left:-33px;top:36px;width:16px;height:16px;border-radius:50%;background:var(--ink);border:2px solid var(--co)}
-.st .d{display:inline-block;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:rgba(47,84,255,.16);color:#a9b8ff;margin-bottom:14px}
+.st .d{display:inline-block;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:rgba(201,162,74,.16);color:var(--co2);margin-bottom:14px}
 .st h3{font-size:30px;margin-bottom:10px}
 .st p{margin:0;color:var(--mute)}
 .st ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
@@ -262,7 +337,7 @@ section.s{padding:clamp(80px,11vw,150px) 0}
 .pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
 .pc{position:relative;display:flex;flex-direction:column;gap:22px;padding:36px 32px;border-radius:var(--r);background:var(--ink2);border:1px solid var(--line);transition:transform .5s var(--e),border-color .5s}
 .pc:hover{transform:translateY(-8px);border-color:rgba(255,255,255,.2)}
-.pc.f{background:var(--co);border-color:var(--co);box-shadow:0 40px 80px -30px rgba(47,84,255,.7)}
+.pc.f{background:var(--co);border-color:var(--co);box-shadow:0 40px 80px -30px rgba(201,162,74,.7)}
 .pc .bd{position:absolute;top:24px;right:24px;background:var(--cr);color:#fff;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
 .pc h3{font-size:28px}
 .pc .ds{margin:0;color:var(--mute);font-size:16px;min-height:52px}.pc.f .ds{color:rgba(255,255,255,.82)}
@@ -271,7 +346,7 @@ section.s{padding:clamp(80px,11vw,150px) 0}
 .pc ul{list-style:none;margin:0;padding:22px 0 0;border-top:1px solid var(--line);display:grid;gap:13px;flex:1;font-size:16px}
 .pc.f ul{border-color:rgba(255,255,255,.25)}
 .pc li{display:flex;gap:12px;align-items:flex-start}
-.pc li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:rgba(47,84,255,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.3l2.6 2.6L14 7.5' stroke='%23a9b8ff' stroke-width='2' fill='none'/%3E%3C/svg%3E")}
+.pc li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:rgba(201,162,74,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.3l2.6 2.6L14 7.5' stroke='%23e0bd6a' stroke-width='2' fill='none'/%3E%3C/svg%3E")}
 .pc.f li::before{background:rgba(255,255,255,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.3l2.6 2.6L14 7.5' stroke='%23fff' stroke-width='2' fill='none'/%3E%3C/svg%3E")}
 .pc .btn{width:100%}
 .pc.f .btn{background:#fff;color:var(--ink);border-color:#fff}.pc.f .btn::before{background:var(--ink)}.pc.f .btn:hover{color:#fff}
@@ -308,7 +383,7 @@ details p{margin:-6px 0 26px;color:#5b5e6b;max-width:620px;font-size:17px}
 
 <style>
 #contact{position:relative;overflow:hidden}
-#contact .glow{width:520px;height:520px;background:rgba(47,84,255,.35);left:-160px;top:10%}
+#contact .glow{width:520px;height:520px;background:rgba(201,162,74,.35);left:-160px;top:10%}
 .ct{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:start}
 .ct h2{font-size:clamp(38px,5.2vw,68px)}
 .ct .cimg{width:100%;max-width:520px;margin:10px 0 0 -4%}
@@ -323,7 +398,7 @@ label{display:grid;gap:8px;font-size:14px;font-weight:600;color:var(--mute)}
 input,select,textarea{font:16px Geist,system-ui,sans-serif;color:var(--txt);background:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-height:52px;width:100%;transition:border-color .3s,box-shadow .3s}
 select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%239b9eac' stroke-width='2' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
 textarea{min-height:130px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--co);box-shadow:0 0 0 4px rgba(47,84,255,.25)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--co);box-shadow:0 0 0 4px rgba(201,162,74,.25)}
 fieldset{border:0;padding:0;margin:0}
 legend{font-size:14px;font-weight:600;color:var(--mute);margin-bottom:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -333,7 +408,7 @@ legend{font-size:14px;font-weight:600;color:var(--mute);margin-bottom:10px}
 .chips input:checked+span{background:var(--co);border-color:var(--co)}
 .chips input:focus-visible+span{outline:2px solid var(--cr);outline-offset:3px}
 form .btn{grid-column:1/-1;width:100%}
-#ok{grid-column:1/-1;display:none;padding:16px 18px;border-radius:14px;background:rgba(47,84,255,.15);border:1px solid rgba(47,84,255,.4);font-size:15px}
+#ok{grid-column:1/-1;display:none;padding:16px 18px;border-radius:14px;background:rgba(201,162,74,.15);border:1px solid rgba(201,162,74,.4);font-size:15px}
 @media(max-width:920px){.ct{grid-template-columns:1fr}.ct .cimg{max-width:420px}}
 @media(max-width:520px){form{grid-template-columns:1fr}}
 </style>
@@ -372,7 +447,7 @@ footer{background:var(--ink2);border-radius:44px 44px 0 0;padding:72px 0 30px;ov
 </style>
 <footer><div class="w">
 <div class="fg">
-<div><a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#2f54ff"/><path d="M9 7v14M9 14l8-7M12 11.5L19 21" stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="21" cy="8" r="2.4" fill="#ff5b3a"/></svg>Keloar Studio</a><p>Studio de création de sites web et de marketing digital, pour les entreprises qui veulent plus de clients.</p></div>
+<div><a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#c9a24a"/><path d="M9 7v14M9 14l8-7M12 11.5L19 21" stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="21" cy="8" r="2.4" fill="#8a3424"/></svg>Keloar Studio</a><p>Studio de création de sites web et de marketing digital, pour les entreprises qui veulent plus de clients.</p></div>
 <div><h4>Services</h4><a href="#services">Sites vitrines</a><a href="#services">E-commerce</a><a href="#services">Référencement</a><a href="#services">Publicité</a></div>
 <div><h4>Studio</h4><a href="#methode">Méthode</a><a href="#concepts">Concepts</a><a href="#formules">Formules</a><a href="#contact">Contact</a></div>
 <div><h4>Légal</h4><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a></div>
@@ -385,7 +460,7 @@ footer{background:var(--ink2);border-radius:44px 44px 0 0;padding:72px 0 30px;ov
 #cur,#dot{position:fixed;top:0;left:0;pointer-events:none;z-index:99;border-radius:50%;display:none}
 #cur{width:42px;height:42px;margin:-21px 0 0 -21px;border:1.5px solid rgba(243,243,239,.6);transition:width .3s,height .3s,margin .3s,background .3s,border-color .3s}
 #dot{width:6px;height:6px;margin:-3px 0 0 -3px;background:var(--cr)}
-#cur.on{width:76px;height:76px;margin:-38px 0 0 -38px;background:rgba(47,84,255,.18);border-color:var(--co)}
+#cur.on{width:76px;height:76px;margin:-38px 0 0 -38px;background:rgba(201,162,74,.18);border-color:var(--co)}
 @media(pointer:fine){#cur,#dot{display:block}}
 </style>
 <div id="cur"></div><div id="dot"></div>
@@ -396,7 +471,7 @@ footer{background:var(--ink2);border-radius:44px 44px 0 0;padding:72px 0 30px;ov
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const star='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z" fill="#ff5b3a"/></svg>';
+const star='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z" fill="#8a3424"/></svg>';
 
 const words=['Sites vitrines','E-commerce','Référencement','Meta Ads','Google Ads','Réseaux sociaux','Identité visuelle'];
 const line=words.map(w=>`<span>${w}${star}</span>`).join('');
